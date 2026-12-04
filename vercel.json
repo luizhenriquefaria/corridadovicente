@@ -1,0 +1,11 @@
+{
+  "headers": [
+    {
+      "source": "/aniversario-vicente.ics",
+      "headers": [
+        { "key": "Content-Type", "value": "text/calendar; charset=utf-8" },
+        { "key": "Content-Disposition", "value": "inline; filename=aniversario-vicente.ics" }
+      ]
+    }
+  ]
+}

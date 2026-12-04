@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Convite Vicente//PT
+BEGIN:VEVENT
+UID:vicente-20270222T220000Z@convite
+DTSTAMP:20261204T153130Z
+DTSTART:20270222T220000Z
+DTEND:20270223T010000Z
+SUMMARY:Aniversário do Vicente
+LOCATION:La Babilônia Kids\, Rua Domingos Pricoli\, 49 (Sala 1)\, Jardim Central Pricoli\, Mococa – SP\, CEP 13736-562
+DESCRIPTION:Venha acelerar com a gente na festa do Vicente!
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Amanhã tem festa do Vicente!
+END:VALARM
+END:VEVENT
+END:VCALENDAR
